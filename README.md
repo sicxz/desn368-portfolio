@@ -8,7 +8,7 @@ DESN 368 · Web Design + Code 1 · Fall 2026 · Eastern Washington University
 
 This repository documents my journey through DESN 368, where I learned to build for the web with HTML and CSS, and how the web works at the source level.
 
-- [View my live site](https://sicxz.github.io/[your-repo-name]/)
+- [View my live site] (https://sicxz.github.io/[your-repo-name]/)
 - [View my learning log](https://sicxz.github.io/[your-repo-name]/learning-log.html): weekly progress and exercises
 
 ## My service
