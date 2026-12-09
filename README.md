@@ -1,7 +1,7 @@
 # DESN 368 Demo Portfolio
 
-- **Live site:** https://sicxz.github.io/desn368-f26-portfolio/
-- **Learning log:** https://sicxz.github.io/desn368-f26-portfolio-demo/learning-log.html
+- **Live site:** [https://sicxz.github.io/desn368-f26-portfolio/](https://sicxz.github.io/desn368-portfolio/)
+- **Learning log:** https://sicxz.github.io/desn368-f26-portfolio/learning-log.html
 
 ## What I offer
 Web pages and show posters for local bands and campus clubs.
