@@ -1,25 +1,35 @@
-# DESN 368 Demo Portfolio
+# DESN 368 portfolio
 
-- **Live site:** [https://sicxz.github.io/desn368-f26-portfolio/](https://sicxz.github.io/desn368-portfolio/)
-- **Learning log:** [https://sicxz.github.io/desn368-f26-portfolio/learning-log.html](https://sicxz.github.io/desn368-portfolio/learning-log.html)
+- **Live site:** [https://sicxz.github.io/desn368-portfolio/](https://sicxz.github.io/desn368-portfolio/)
+- **Learning log:** [https://sicxz.github.io/desn368-portfolio/learning-log.html](https://sicxz.github.io/desn368-portfolio/learning-log.html)
 
-## What I offer
-Web pages and show posters for local bands and campus clubs.
-- **CTA:** Get in touch
-- **Services:** One-Page Websites, Show & Event Posters, Basic Brand Kit
 
-## Design
-- **Fonts:** Georgia (headings), Arial (body)
-- **Colors:** `#ffffff`, `#f3f4f6`, `#111111`, `#1d4ed8`, `#5b21b6`
-- **Figma:** https://www.figma.com/
 
-## Projects
-- **Recipe Page (`projects/recipe/`):** First HTML and CSS page.
-- **Tribute Page (`projects/tribute/`):** Styled tribute page using Flexbox and CSS variables.
-- **Field Guide (`projects/field-guide/`):** Responsive card guide with a 375px mobile layout.
-- **Campus Show Poster:** Flyer made for a local band show.
+This repository holds your homepage and every project it links to. CodePen takes a deployed Pen offline when a PRO plan ends, so anything your portfolio links to has to live here before the quarter ends.
 
-## Sources & AI
-- Placeholder SVG boxes made for this class demo.
-- Used MDN Web Docs and the Week 9–10 class workshops.
-- No AI assistance used in student code.
+## What is in here
+
+| Folder or file | Holds |
+| --- | --- |
+| `index.html` | your homepage |
+| `css/` | stylesheets |
+| `images/` | images |
+| `js/` | scripts |
+| `projects/` | one folder for each project, each with its own `index.html` |
+| `.github/workflows/` | the file that publishes the site every time a commit reaches GitHub. Leave it alone. |
+| `.devcontainer/` | the Codespace's setup. It installs the preview. Leave it alone. |
+
+## Move-in checklist
+
+Tick a box by changing `[ ]` to `[x]` in this file. Then commit.
+
+- [x] **1. Import your CodePen 2.0 export.** Your homepage Pen, `desn368-home`, becomes `index.html` here.
+- [x] **2. Put each file in its folder.** `style.css` goes in `css/`, images in `images/`, scripts in `js/`. Update every `href` and `src` to match.
+- [x] **3. Switch Pages on.** Settings, then Pages, then Source: GitHub Actions. Put your live address at the top of this file.
+- [x] **4. Check the live site.** Your homepage opens at the live address with its styles and every image.
+- [ ] **5. Move your recipe in:** `projects/recipe/`.
+- [ ] **6. Move your tribute in:** `projects/tribute/`.
+- [ ] **7. Build your field guide here:** `projects/field-guide/`.
+- [ ] **8. Move in any other CodePen project you want to keep.** It can go in any folder you choose inside `projects/`. Not sure what to move? Ask Professor Masingale.
+- [ ] **9. Make your homepage link only to your projects.** Take the old links off the homepage. Link each project by its folder: `projects/recipe/`, not a `codepen.app` address.
+- [ ] **10. Cut the last ties to CodePen.** Search the repository for `codepen` and `cdpn`. No page, stylesheet or script loads anything from those addresses. Then save a copy: Code, then Download ZIP.
