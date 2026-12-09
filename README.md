@@ -1,6 +1,6 @@
 # DESN 368 Demo Portfolio
 
-- **Live site:** https://sicxz.github.io/desn368-f26-portfolio-demo/
+- **Live site:** https://sicxz.github.io/desn368-f26-portfolio/
 - **Learning log:** https://sicxz.github.io/desn368-f26-portfolio-demo/learning-log.html
 
 ## What I offer
