@@ -21,8 +21,6 @@ This repository holds your homepage and every project it links to. CodePen takes
 
 ## Move-in checklist
 
-Tick a box by changing `[ ]` to `[x]` in this file. Then commit.
-
 - [x] **1. Import your CodePen 2.0 export.** Your homepage Pen, `desn368-home`, becomes `index.html` here.
 - [x] **2. Put each file in its folder.** `style.css` goes in `css/`, images in `images/`, scripts in `js/`. Update every `href` and `src` to match.
 - [x] **3. Switch Pages on.** Settings, then Pages, then Source: GitHub Actions. Put your live address at the top of this file.
