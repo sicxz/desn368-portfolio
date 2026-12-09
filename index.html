@@ -1,51 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>· Home</title>
-    
-<link rel="icon" type="image/png" href="my-favicon/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" href="my-favicon/favicon.ico" sizes="32x32" />
-<link rel="icon" href="my-favicon/favicon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="my-favicon/apple-touch-icon.png" />
-<link rel="manifest" href="my-favicon/site.webmanifest" />
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Semi+Expanded:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-  </head>
-
-  <body>
-    <nav class="top-nav">
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="workshop/form">Contact</a></li>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DESN 368 Demo Portfolio</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="site-name" href="index.html">Demo Portfolio</a>
+      <ul class="nav-list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+  </header>
 
-    <main class="homepage">
-      <header class="homepage-header">
-        <h1>Hello World</h1>
-        <p>Welcome to my portfolio</p>
-      </header>
+  <main>
+    <section id="hero">
+      <h1>Web pages and show posters for local bands and campus clubs.</h1>
+      <p>I design simple one-page websites and print flyers for student groups and bands around Cheney and Spokane.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </section>
 
-      <section class="homepage-links">
-        <div class="link-card">
-          <h2><a href="#about">Hello World</a></h2>
-        </div>
-        <div class="link-card">
-          <h2><a href="#about">About Me</a></h2>
-        </div>
-      </section>
-    </main>
+    <section id="about">
+      <h2>About</h2>
+      <div class="two-col">
+        <img src="images/portrait.svg" alt="Simple placeholder portrait box for the demo portfolio">
+        <p>I'm a design student at EWU taking Web Design + Code 1. I use Figma to plan out pages first, then build them with HTML and CSS.</p>
+      </div>
+    </section>
 
-    <footer>
-      <p>Last updated <time datetime="2026-11-23">November 23, 2026</time>.</p>
-    </footer>
-  </body>
+    <section id="services">
+      <h2>Services</h2>
+      <div class="grid">
+        <article class="box">
+          <h3>One-Page Websites</h3>
+          <p>Simple HTML and CSS sites that work on phones and laptops.</p>
+        </article>
+        <article class="box">
+          <h3>Show &amp; Event Posters</h3>
+          <p>Flyers for concerts, gallery nights, and club events.</p>
+        </article>
+        <article class="box">
+          <h3>Basic Brand Kit</h3>
+          <p>A logo, color palette, and font pairing you can use everywhere.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Work</h2>
+      <div class="grid">
+        <article class="box">
+          <img src="images/recipe-thumb.svg" alt="Placeholder thumbnail for the Recipe project">
+          <h3>Recipe Page</h3>
+          <p>My first HTML and CSS project from early in the quarter.</p>
+          <a href="projects/recipe/">Open Recipe</a>
+        </article>
+
+        <article class="box">
+          <img src="images/tribute-thumb.svg" alt="Placeholder thumbnail for the Tribute project">
+          <h3>Tribute Page</h3>
+          <p>A styled page built from a Figma mockup using Flexbox and CSS variables.</p>
+          <a href="projects/tribute/">Open Tribute</a>
+        </article>
+
+        <article class="box">
+          <img src="images/field-guide-thumb.svg" alt="Placeholder thumbnail for the Field Guide project">
+          <h3>Field Guide</h3>
+          <p>A responsive multi-card guide with a mobile layout at 375px.</p>
+          <a href="projects/field-guide/">Open Field Guide</a>
+        </article>
+
+        <article class="box">
+          <img src="images/service-thumb.svg" alt="Placeholder thumbnail for a campus concert poster">
+          <h3>Campus Show Poster</h3>
+          <p>A flyer I made for a local band show to match my poster service.</p>
+          <a href="#contact">Ask about posters</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Send a message if you need a site or a flyer.</p>
+
+      <form action="https://api.web3forms.com/submit" method="POST">
+        <!-- Put your own Web3Forms access key here -->
+        <input type="hidden" name="access_key" value="00000000-0000-0000-0000-000000000000">
+        <!-- Put your own GitHub Pages thanks.html URL here -->
+        <input type="hidden" name="redirect" value="https://sicxz.github.io/desn368-f26-portfolio-demo/thanks.html">
+        <input type="checkbox" name="botcheck" style="display: none;">
+
+        <p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </p>
+
+        <p>
+          <button type="submit" class="btn">Send</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DESN 368 Demo</p>
+    <p>
+      <a href="https://github.com/sicxz">GitHub</a> ·
+      <a href="reflection.html">Reflection</a> ·
+      <a href="learning-log.html">Learning Log</a>
+    </p>
+    <p>No AI assistance used in student code.</p>
+  </footer>
+</body>
 </html>
